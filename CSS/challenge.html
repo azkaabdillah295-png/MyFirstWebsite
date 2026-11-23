@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Siswa</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <!-- Judul Paling Atas di Dalam Tabel -->
+        <thead>
+            <tr>
+                <th colspan="4">Student Data</th>
+            </tr>
+            <!-- Header Kolom -->
+            <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Baris 1 & 2 (Kelas digabung menggunakan rowspan) -->
+            <tr>
+                <td>1</td>
+                <td>Name</td>
+                <td rowspan="2">X-8</td>
+                <td>Surakarta</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Name</td>
+                <td>Boyolali</td>
+            </tr>
+            <!-- Baris 3 -->
+            <tr>
+                <td>3</td>
+                <td>Name</td>
+                <td>X-9</td>
+                <td>Sragen</td>
+            </tr>
+            <!-- Baris 4 & 5 (Kelas digabung menggunakan rowspan) -->
+            <tr>
+                <td>4</td>
+                <td>Name</td>
+                <td rowspan="2">X-10</td>
+                <td>Klaten</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Name</td>
+                <td>Sukoharjo</td>
+            </tr>
+        </tbody>
+        <!-- Catatan Paling Bawah di Dalam Tabel -->
+        <tfoot>
+            <tr>
+                <th colspan="4">SMA Al-Abidin Bilingual School Surakarta</th>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

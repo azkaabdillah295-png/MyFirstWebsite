@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midterm Assessment - ICT X</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-4 font-sans text-gray-800">
+
+  <nav class="bg-blue-700 text-white p-3 flex justify-between items-center rounded mb-4">
+    <div class="font-bold">ICT Assessment</div>
+    <div class="flex gap-4 text-sm">
+      <a href="#" class="hover:underline">Home</a>
+      <a href="#" class="hover:underline">Form</a>
+    </div>
+  </nav>
+
+  <header class="bg-blue-600 text-white p-6 text-center rounded mb-6 shadow">
+    <h1 class="text-2xl font-bold mb-2">Midterm Assessment ICT</h1>
+    <p class="text-sm text-blue-100">Silahkan isi form di bawah ini untuk membuat project static website.</p>
+  </header>
+
+  <main class="grid grid-cols-1 lg:grid-cols-2 gap-6 container mx-auto">
+    
+    <section class="bg-white p-5 rounded border border-gray-300 shadow-sm">
+      <h2 class="text-lg font-bold mb-4 text-blue-600 border-b pb-2">Form Pendaftaran</h2>
+      
+      <form action="#" method="POST">
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Nama Lengkap</label>
+          <input type="text" placeholder="Nama Anda" class="w-full p-2 border border-gray-400 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Nama Tim</label>
+          <input type="text" placeholder="Nama Tim" class="w-full p-2 border border-gray-400 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Nomor Telepon</label>
+          <input type="tel" placeholder="08xxx" class="w-full p-2 border border-gray-400 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Kategori Proyek</label>
+          <select class="w-full p-2 border border-gray-400 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="">-- Pilih --</option>
+            <option value="web">Web Development</option>
+            <option value="uiux">UI/UX Design</option>
+          </select>
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Gender</label>
+          <div class="flex gap-4">
+            <label class="text-sm"><input type="radio" name="gender" class="accent-blue-600"> Laki-laki</label>
+            <label class="text-sm"><input type="radio" name="gender" class="accent-blue-600"> Perempuan</label>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Tipe Partisipasi</label>
+          <div class="flex gap-4">
+            <label class="text-sm"><input type="radio" name="partisipasi" class="accent-blue-600"> Individu</label>
+            <label class="text-sm"><input type="radio" name="partisipasi" class="accent-blue-600"> Kelompok</label>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Deskripsi Project</label>
+          <textarea rows="3" placeholder="Deskripsi singkat..." class="w-full p-2 border border-gray-400 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition">
+          Kirim Data
+        </button>
+      </form>
+    </section>
+
+    <section class="bg-white p-5 rounded border border-gray-300 shadow-sm overflow-x-auto">
+      <h2 class="text-lg font-bold mb-4 text-blue-600 border-b pb-2">Data Peserta</h2>
+      
+      <table class="w-full border-collapse border border-gray-400">
+        <thead>
+          <tr class="bg-gray-200 text-left">
+            <th class="border border-gray-400 p-2 text-sm">No</th>
+            <th class="border border-gray-400 p-2 text-sm">Nama Tim</th>
+            <th class="border border-gray-400 p-2 text-sm">Kategori</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="border border-gray-400 p-2 text-sm">1</td>
+            <td class="border border-gray-400 p-2 text-sm">Alpha Team</td>
+            <td class="border border-gray-400 p-2 text-sm">Web Development</td>
+          </tr>
+          <tr class="bg-gray-50">
+            <td class="border border-gray-400 p-2 text-sm">2</td>
+            <td class="border border-gray-400 p-2 text-sm">Beta Creative</td>
+            <td class="border border-gray-400 p-2 text-sm">UI/UX Design</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="bg-gray-800 text-white text-center p-4 mt-6 rounded text-xs">
+    <p>Academic Year 2026/2027 - Midterm Assessment ICT Kelas X</p>
+  </footer>
+
+</body>
+</html>
